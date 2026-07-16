@@ -28,6 +28,8 @@ from ai_os_shared.health import HealthRegistry
 from ai_os_shared.telemetry import setup_telemetry
 from ai_os_shared.tenant_context import reset_context, set_context
 
+import utils.transport
+import utils.session
 log = structlog.get_logger("aios.app")
 
 

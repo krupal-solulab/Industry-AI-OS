@@ -21,6 +21,8 @@ from ai_os_shared.settings import get_settings
 from ai_os_shared.tenant_context import require_context
 from ai_os_shared.types import Resource
 
+import utils.transport
+import utils.session
 health = HealthRegistry("admin")
 
 
